@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omniscia Village - NIRD</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Electrolize&family=Rajdhani:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div id="splash-screen">
+        <h2>Bienvenue à OMNISCIA VILLAGE</h2>
+        <p>Veuillez choisir votre avatar et entrer votre nom.</p>
+        
+        <div id="avatar-selection">
+            <button id="prev-avatar">◀</button>
+                <img id="chosen-avatar" src="fille.png" alt="Avatar du Joueur">
+            <button id="next-avatar">▶</button>
+            <p id="avatar-name">Femme</p>
+        </div>
+
+        <input type="text" id="pseudo-input" placeholder="Entrez votre Pseudo ici (Max 12 car.)" maxlength="12">
+        <button id="start-game">Démarrer le Jeu</button>
+    </div>
+
+    <div id="game-content" style="display: none;">
+
+        <div id="control-and-menu-container">
+            <img id="player-control-mascotte" src="" alt="Contrôleur de Progression">
+            
+            <div id="toggle-menu-button">≫</div>
+            
+            <div id="progress-menu">
+                <h3>Statistique</h3>
+                
+                <div id="progress-status-info">
+                    </div>
+                
+                <div class="jauge-group">
+                    <label for="jauge-inclusif">Inclusif :</label>
+                    <div class="jauge-barre" id="jauge-inclusif">
+                        <div class="jauge-remplissage" style="width: 0%;"></div>
+                    </div>
+                </div>
+                
+                <div class="jauge-group">
+                    <label for="jauge-responsable">Responsable :</label>
+                    <div class="jauge-barre" id="jauge-responsable">
+                        <div class="jauge-remplissage" style="width: 0%;"></div>
+                    </div>
+                </div>
+
+                <div class="jauge-group">
+                    <label for="jauge-durable">Durable :</label>
+                    <div class="jauge-barre" id="jauge-durable">
+                        <div class="jauge-remplissage" style="width: 0%;"></div>
+                    </div>
+                </div>
+                
+                <hr>
+                <p id="total-score-display">Score Total : 0%</p>
+            </div>
+        </div>
+        
+        <div id="dialogue-fixed-area">
+            <img id="mascotte" src="chevalier.png" alt="Léo">
+            <div id="dialog-box">
+                <span id="speaker-name">Léo</span>
+                <p id="narration">Chargement du scénario...</p>
+            </div>
+        </div>
+
+        <img id="mascotte-options" src="" alt="Votre Avatar (Caché)">
+        
+        <div id="options-container">
+            </div>
+        
+        <div id="result-area" style="display:none;">
+            <h2>Bilan Final de Résistance</h2>
+            <p id="result-text"></p>
+        </div>
+    </div> 
+    <script src="script.js"></script>
+</body>
+</html>
